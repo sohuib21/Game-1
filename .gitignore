@@ -1,0 +1,16 @@
+build/
+*.tmp
+game-models/
+game/Binaries/
+game/Intermediate/
+game/Saved/
+game/DerivedDataCache/
+game/.vs/
+game/*.sln
+game/Content/Dolls/
+game/Content/Cloth/
+game/Content/World/
+game/Content/Sounds/
+game/Saved_*/
+__pycache__/
+*.blend1
